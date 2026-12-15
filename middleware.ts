@@ -77,5 +77,5 @@ function pickLocale(request: NextRequest): Locale {
 export const config = {
   // Skip Next.js internals, API routes and any path that looks like a static asset
   // (anything containing a dot, e.g. `/favicon.ico`, `/images/logo.svg`).
-  matcher: ["/((?!_next/|api/|.*\\..*).*)"],
+  matcher: ["/((?!_next/|api/|\\.well-known/|.*\\..*).*)"],
 }
