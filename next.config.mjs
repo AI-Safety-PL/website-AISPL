@@ -14,6 +14,14 @@ const nextConfig = {
       },
     ]
   },
+  async headers() {
+    return [
+      {
+        source: "/.well-known/mojecertpl/verification",
+        headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
+      },
+    ]
+  },
   typescript: {
     ignoreBuildErrors: true,
   },
