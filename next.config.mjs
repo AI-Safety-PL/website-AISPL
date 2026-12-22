@@ -12,6 +12,13 @@ const nextConfig = {
         destination: "/en/mentoring-kariery",
         permanent: true,
       },
+      // Anonymous misconduct report form (Sexual Misconduct and Complaints Policy).
+      // Temporary (307) so the target form can be swapped without browser caching.
+      ...["/report", "/pl/report", "/en/report"].map((source) => ({
+        source,
+        destination: "https://forms.gle/kjxPLfG6QyXEu71L9",
+        permanent: false,
+      })),
     ]
   },
   async headers() {
