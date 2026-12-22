@@ -19,6 +19,17 @@ const nextConfig = {
         destination: "https://forms.gle/kjxPLfG6QyXEu71L9",
         permanent: false,
       })),
+      // Short, shareable links for common community resources.
+      ...[
+        { source: "/slack", destination: "https://forms.gle/J2yTVJXYcaMyR5i56" },
+        { source: "/advice", destination: "https://forms.gle/J2yTVJXYcaMyR5i56" },
+        { source: "/events", destination: "https://luma.com/aisafetypl" },
+        { source: "/luma", destination: "https://luma.com/aisafetypl" },
+      ].map(({ source, destination }) => ({
+        source,
+        destination,
+        permanent: false,
+      })),
     ]
   },
   async headers() {
